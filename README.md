@@ -98,7 +98,7 @@ Maven builds a self-contained shaded executable JAR in `target/Cryptease-2.0.0.j
 
 ### Publishing a New Release
 
-Pushing a version tag matching `v*` (for example `git tag v2.0.0 && git push origin v2.0.0`) automatically triggers [`.github/workflows/release.yml`](.github/workflows/release.yml) to build and publish the fat JAR, Windows native bundle, Linux native bundles, and `SHA256SUMS.txt` to GitHub Releases.
+Pushing a version tag matching `v*` (for example `git tag v2.0.0 && git push origin v2.0.0`) or manually running **Release Build & Publish** from the GitHub Actions tab (`workflow_dispatch`, with `publish_release` checked) automatically builds and publishes the fat JAR, Windows native bundle, Linux native bundles, and `SHA256SUMS.txt` to GitHub Releases.
 
 ---
 
