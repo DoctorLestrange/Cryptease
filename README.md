@@ -54,16 +54,6 @@ Cryptease outputs compact, whitespace-tolerant ASCII envelopes so ciphertexts ca
 
 ---
 
-## Themes & Adaptive Icons
-
-Cryptease ships with Cupertino-inspired themes (`FlatLaf macOS Dark` by default and `FlatLaf macOS Light`) and switches between matching vector icons automatically:
-
-| Dark Theme (`shield_icon_1.svg`) | Light Theme (`shield_icon_2.svg`) |
-| :---: | :---: |
-| <img src="src/main/java/res/shield_icon_1.svg" width="64" height="64" alt="Cryptease Dark Theme Icon"> | <img src="src/main/java/res/shield_icon_2.svg" width="64" height="64" alt="Cryptease Light Theme Icon"> |
-
----
-
 ## Requirements
 
 - **Native Windows / Linux bundles**: **No Java / JDK installation required** (self-contained runtime bundled).
