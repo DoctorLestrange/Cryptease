@@ -30,7 +30,7 @@ jobs:
       - name: Resolve version
         id: meta
         run: |
-          VERSION=$(mvn --batch-mode help:evaluate -Dexpression=project.version -q -DforceStdout)
+          VERSION=$(python3 -c "import xml.etree.ElementTree as ET; print(ET.parse('pom.xml').getroot().find('{http://maven.apache.org/POM/4.0.0}version').text.strip())")
           echo "version=${VERSION}" >> "$GITHUB_OUTPUT"
 
       - name: Upload fat JAR artifact
@@ -61,7 +61,9 @@ jobs:
         id: meta
         shell: pwsh
         run: |
-          $version = (mvn --batch-mode help:evaluate -Dexpression=project.version -q -DforceStdout).Trim()
+          [xml]$pom = Get-Content -Raw pom.xml
+          $version = $pom.project.version.Trim()
+          if ($version -notmatch '^\d+\.\d+\.\d+$') { throw "Unexpected version in pom.xml: $version" }
           echo "version=$version" >> $env:GITHUB_OUTPUT
           New-Item -ItemType Directory -Force -Path target/jpackage-input, target/jpackage-out, release-out | Out-Null
           Copy-Item "target/Cryptease-$version.jar" "target/jpackage-input/Cryptease-$version.jar"
@@ -120,7 +122,7 @@ jobs:
       - name: Resolve version and stage jpackage input
         id: meta
         run: |
-          VERSION=$(mvn --batch-mode help:evaluate -Dexpression=project.version -q -DforceStdout)
+          VERSION=$(python3 -c "import xml.etree.ElementTree as ET; print(ET.parse('pom.xml').getroot().find('{http://maven.apache.org/POM/4.0.0}version').text.strip())")
           echo "version=${VERSION}" >> "$GITHUB_OUTPUT"
           mkdir -p target/jpackage-input target/jpackage-out target/jpackage-deb release-out
           cp "target/Cryptease-${VERSION}.jar" "target/jpackage-input/Cryptease-${VERSION}.jar"
