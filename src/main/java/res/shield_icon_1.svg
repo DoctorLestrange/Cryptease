@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg id="Layer_1" xmlns="http://www.w3.org/2000/svg" version="1.1" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 131.2 131.2">
+  <!-- Generator: Adobe Illustrator 30.8.2, SVG Export Plug-In . SVG Version: 2.1.4 Build 7)  -->
+  <defs>
+    <style>
+      .st0 {
+        fill-opacity: .12;
+        stroke-opacity: .9;
+      }
+
+      .st0, .st1 {
+        fill: #fff;
+      }
+
+      .st0, .st2, .st3 {
+        stroke: #fff;
+      }
+
+      .st0, .st3 {
+        stroke-linecap: round;
+        stroke-linejoin: round;
+        stroke-width: 5.76px;
+      }
+
+      .st2 {
+        fill: url(#linear-gradient);
+        stroke-miterlimit: 5.12;
+        stroke-opacity: .18;
+        stroke-width: 3.2px;
+      }
+
+      .st3 {
+        fill: none;
+      }
+    </style>
+    <linearGradient id="linear-gradient" x1="1.6" y1="65.6" x2="129.6" y2="65.6" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#002d46"/>
+      <stop offset=".21" stop-color="#00416a"/>
+      <stop offset=".39" stop-color="#004f83"/>
+      <stop offset=".5" stop-color="#00558c"/>
+      <stop offset=".7" stop-color="#08528c"/>
+      <stop offset="1" stop-color="#204d8c"/>
+    </linearGradient>
+  </defs>
+  <rect class="st2" x="1.6" y="1.6" width="128" height="128" rx="15.36" ry="15.36"/>
+  <path class="st0" d="M65.6,13.22l42.61,15.98c0,46.16-15.98,72.8-42.61,88.78-26.63-15.98-42.61-42.61-42.61-88.78l42.61-15.98Z"/>
+  <g>
+    <rect class="st1" x="45.71" y="57.43" width="39.77" height="31.49" rx="3.2" ry="3.2"/>
+    <path class="st3" d="M53.67,57.43v-10.74c0-11.93,23.86-11.93,23.86,0v10.74"/>
+  </g>
+</svg>
